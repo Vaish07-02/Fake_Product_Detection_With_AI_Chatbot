@@ -1,0 +1,9 @@
+Test accuracy: 0.9462  (scikit-learn 1.7.2)
+              precision    recall  f1-score   support
+
+        Real       0.94      0.95      0.95      4043
+        Fake       0.95      0.94      0.95      4040
+
+    accuracy                           0.95      8083
+   macro avg       0.95      0.95      0.95      8083
+weighted avg       0.95      0.95      0.95      8083
